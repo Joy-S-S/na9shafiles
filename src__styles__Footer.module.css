@@ -1,0 +1,59 @@
+.footer {
+  background: var(--primary);
+  color: #fff;
+  padding: var(--space-sm) 0;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Changed from nowrap to permit wrapping */
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+}
+
+@media (max-width: 576px) {
+  .row {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-md); /* Increased gap for better spacing */
+    padding: var(--space-md) 0;
+  }
+  .copy {
+    white-space: normal; /* Allow wrap if text is long */
+    line-height: 1.4;
+  }
+}
+
+.copy {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+.socialLinks {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: center;
+}
+
+.socialBtn {
+  width: 32px;
+  height: 32px;
+  min-height: auto;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  transition: var(--transition);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.socialBtn:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,247 @@
+.page {
+  padding: clamp(30px, 8vh, 80px) 0;
+  min-height: calc(100vh - 400px);
+  background: var(--bg);
+}
+
+.trackCard {
+  max-width: clamp(300px, 95vw, 750px);
+  margin: 0 auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.searchForm {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.input {
+  flex: 1;
+  height: 54px;
+  padding: 0 20px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s;
+  background-color: #fafafa;
+}
+
+.input::placeholder {
+  color: #adb5bd;
+  font-weight: 500;
+  font-family: var(--font);
+  text-align: right;
+  direction: rtl;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.button {
+  height: 54px;
+  padding: 0 30px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error {
+  background: #fff5f5;
+  color: #e53e3e;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.result {
+  text-align: right;
+  margin-top: 40px;
+  border-top: 2px dashed #eee;
+  padding-top: 40px;
+}
+
+.orderMeta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+  color: #555;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.orderId {
+  color: var(--primary);
+  font-family: monospace;
+  font-size: 1.1rem;
+}
+
+.statusBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border-radius: 15px;
+  margin-bottom: var(--space-2xl);
+  font-size: 1.1rem;
+}
+
+.statusBanner i {
+  font-size: 1.5rem;
+}
+
+.progressWrapper {
+  margin-bottom: 50px;
+  padding: 0 20px;
+}
+
+.progressBar {
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.progressFill {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  flex: 1;
+  text-align: center;
+}
+
+.stepDot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.5s;
+}
+
+.stepLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #999;
+  transition: all 0.5s;
+}
+
+.stepActive .stepLabel {
+  color: #333;
+}
+
+.orderSummary {
+  background: #fcfcfc;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #f0f0f0;
+}
+
+.orderSummary h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.summaryItems {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: 20px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+}
+
+.itemName {
+  font-weight: 600;
+}
+
+.itemMeta {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 600px) {
+  .trackCard {
+    padding: 25px 20px;
+  }
+  
+  .searchForm {
+    flex-direction: column;
+  }
+  
+  .title {
+    font-size: 1.8rem;
+  }
+  
+  .stepLabel {
+    display: none;
+  }
+}

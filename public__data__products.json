@@ -1,0 +1,636 @@
+[
+    {
+        "id": 11,
+        "name": "Jujutsu Kaisen - Classic Hoodie",
+        "price": 500,
+        "image": "Products/11/1.webp",
+        "category": "hoodies",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/11/2.webp",
+            "Products/11/3.webp",
+            "Products/11/4.webp"
+        ],
+        "availableOptions": {
+            "S": [
+                "بيبي بلو"
+            ],
+            "M": [
+                "بيبي بلو",
+                "مينت جرين"
+            ],
+            "L": [
+                "بيبي بلو"
+            ],
+            "XL": [
+                "بيبي بلو"
+            ],
+            "XXL": [
+                "بيبي بلو"
+            ],
+            "XXXL": [
+                "بيبي بلو"
+            ]
+        }
+    },
+    {
+        "id": 12,
+        "name": "ديث نوت - Classic Hoodie",
+        "price": 500,
+        "image": "Products/12/1.webp",
+        "category": "hoodies",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/12/2.webp",
+            "Products/12/3.webp",
+            "Products/12/4.webp"
+        ],
+        "availableOptions": {
+            "S": [
+                "بيبي بلو"
+            ],
+            "M": [
+                "بيبي بلو",
+                "مينت جرين"
+            ],
+            "L": [
+                "بيبي بلو"
+            ],
+            "XL": [
+                "بيبي بلو"
+            ],
+            "XXL": [
+                "بيبي بلو"
+            ],
+            "XXXL": [
+                "بيبي بلو"
+            ]
+        }
+    },
+    {
+        "id": 13,
+        "name": "انا مش بني ادم انا مهندس - Classic Hoodie",
+        "price": 430,
+        "image": "Products/13/1.webp",
+        "category": "hoodies",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/13/2.webp",
+            "Products/13/3.webp",
+            "Products/13/4.webp"
+        ],
+        "availableOptions": {
+            "S": [
+                "بيبي بلو"
+            ],
+            "M": [
+                "بيبي بلو",
+                "مينت جرين"
+            ],
+            "L": [
+                "بيبي بلو"
+            ],
+            "XL": [
+                "بيبي بلو"
+            ],
+            "XXL": [
+                "بيبي بلو"
+            ],
+            "XXXL": [
+                "بيبي بلو"
+            ]
+        }
+    },
+    {
+        "id": 14,
+        "name": "ايتاتشي - Classic Hoodie",
+        "price": 450,
+        "image": "Products/14/1.webp",
+        "category": "hoodies",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/14/2.webp",
+            "Products/14/3.webp",
+            "Products/14/4.webp",
+            "Products/14/5.webp",
+            "Products/14/6.webp"
+        ],
+        "availableOptions": {
+            "S": [
+                "بيبي بلو"
+            ],
+            "M": [
+                "بيبي بلو",
+                "مينت جرين"
+            ],
+            "L": [
+                "بيبي بلو"
+            ],
+            "XL": [
+                "بيبي بلو",
+                "أبيض"
+            ],
+            "XXL": [
+                "بيبي بلو",
+                "أبيض"
+            ],
+            "XXXL": [
+                "بيبي بلو"
+            ]
+        }
+    },
+    {
+        "id": 15,
+        "name": "Anime - هجوم العمالقة - Classic Hoodie",
+        "price": 425,
+        "image": "Products/15/1.webp",
+        "category": "hoodies",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/15/2.webp",
+            "Products/15/3.webp",
+            "Products/15/4.webp",
+            "Products/15/5.webp",
+            "Products/15/6.webp"
+        ],
+        "availableOptions": {
+            "S": [
+                "بيبي بلو"
+            ],
+            "M": [
+                "بيبي بلو",
+                "مينت جرين"
+            ],
+            "L": [
+                "بيبي بلو",
+                "مينت جرين"
+            ],
+            "XL": [
+                "بيبي بلو"
+            ],
+            "XXL": [
+                "بيبي بلو",
+                "أبيض"
+            ],
+            "XXXL": [
+                "بيبي بلو",
+                "أبيض"
+            ]
+        }
+    },
+    {
+        "id": 16,
+        "name": "Anime - وان بيس : لوفي - Classic Hoodie",
+        "price": 430,
+        "image": "Products/16/1.webp",
+        "category": "hoodies",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/16/2.webp"
+        ],
+        "availableOptions": {
+            "XXL": [
+                "أبيض"
+            ],
+            "XXXL": [
+                "أبيض"
+            ]
+        }
+    },
+    {
+        "id": 21,
+        "name": "ورد - Tote bag",
+        "price": 160,
+        "image": "Products/21/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/21/2.webp",
+            "Products/21/3.webp",
+            "Products/21/4.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود",
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 22,
+        "name": "ستيتش ولد كيوت - Tote bag",
+        "price": 160,
+        "image": "Products/22/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/22/2.webp",
+            "Products/22/3.webp",
+            "Products/22/4.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود",
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 23,
+        "name": "توتي باج star - Tote bag",
+        "price": 160,
+        "image": "Products/23/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/23/2.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود"
+            ]
+        }
+    },
+    {
+        "id": 24,
+        "name": "We are never old for disney - Tote bag",
+        "price": 225,
+        "image": "Products/24/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/24/2.webp",
+            "Products/24/3.webp",
+            "Products/24/4.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود",
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 25,
+        "name": "وَعْيٌ - Tote bag",
+        "price": 160,
+        "image": "Products/25/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/25/2.webp",
+            "Products/25/3.webp",
+            "Products/25/4.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود",
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 26,
+        "name": "sunflower - Tote bag",
+        "price": 160,
+        "image": "Products/26/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/26/2.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود"
+            ]
+        }
+    },
+    {
+        "id": 27,
+        "name": "No rain no flowers - Tote bag",
+        "price": 160,
+        "image": "Products/27/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/27/2.webp",
+            "Products/27/3.webp",
+            "Products/27/4.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "أسود",
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 28,
+        "name": "Butterfly - Tote bag",
+        "price": 160,
+        "image": "Products/28/1.webp",
+        "category": "tote-bags",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/28/2.webp"
+        ],
+        "availableOptions": {
+            "32*40cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 50,
+        "name": "Elsa Frozen - Pouch",
+        "price": 110,
+        "image": "Products/50/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/50/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 51,
+        "name": "Cute and Fluffy Stitch - Pouch",
+        "price": 110,
+        "image": "Products/51/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/51/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 52,
+        "name": "اعتزل ضجيج العالم ☕ - Pouch",
+        "price": 80,
+        "image": "Products/52/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/52/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 53,
+        "name": "Butterfly - Pouch",
+        "price": 100,
+        "image": "Products/53/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/53/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 54,
+        "name": "Eren Yeager - Pouch",
+        "price": 110,
+        "image": "Products/54/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/54/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 55,
+        "name": "حِكْمَةٌ - Pouch",
+        "price": 80,
+        "image": "Products/55/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/55/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 56,
+        "name": "قلب عنكبوت - Pouch",
+        "price": 80,
+        "image": "Products/56/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/56/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 57,
+        "name": "صَبْرٌ - Pouch",
+        "price": 110,
+        "image": "Products/57/1.webp",
+        "category": "Pouches",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/57/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 41,
+        "name": "كيلوا - Long sleeve Tshirt",
+        "price": 370,
+        "image": "Products/41/1.webp",
+        "category": "long-sleeves",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/41/2.webp",
+            "Products/41/3.webp",
+            "Products/41/4.webp",
+            "Products/41/5.webp",
+            "Products/41/6.webp"
+        ],
+        "availableOptions": {
+            "M": [
+                "أبيض",
+                "أحمر",
+                "رصاصي"
+            ],
+            "L": [
+                "أحمر",
+                "رصاصي"
+            ],
+            "XL": [
+                "أبيض",
+                "أحمر"
+            ],
+            "XXL": [
+                "أحمر",
+                "أبيض"
+            ],
+            "XXXL": [
+                "أبيض",
+                "أحمر",
+                "رصاصي"
+            ]
+        }
+    },
+    {
+        "id": 42,
+        "name": "Peace - Long sleeve Tshirt",
+        "price": 350,
+        "image": "Products/42/1.webp",
+        "category": "long-sleeves",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/42/2.webp",
+            "Products/42/3.webp",
+            "Products/42/4.webp",
+            "Products/42/5.webp",
+            "Products/42/6.webp"
+        ],
+        "availableOptions": {
+            "M": [
+                "أبيض",
+                "أحمر",
+                "رصاصي"
+            ],
+            "L": [
+                "أحمر",
+                "رصاصي"
+            ],
+            "XL": [
+                "أبيض",
+                "أحمر"
+            ],
+            "XXL": [
+                "أحمر"
+            ],
+            "XXXL": [
+                "أبيض",
+                "أحمر",
+                "رصاصي"
+            ]
+        }
+    },
+    {
+        "id": 43,
+        "name": "لوفي - Long sleeve Tshirt",
+        "price": 370,
+        "image": "Products/43/1.webp",
+        "category": "long-sleeves",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/43/2.webp",
+            "Products/43/3.webp",
+            "Products/43/4.webp"
+        ],
+        "availableOptions": {
+            "M": [
+                "أبيض",
+                "رصاصي"
+            ],
+            "L": [
+                "رصاصي"
+            ],
+            "XL": [
+                "أبيض"
+            ],
+            "XXXL": [
+                "أبيض",
+                "رصاصي"
+            ]
+        }
+    },
+    {
+        "id": 62,
+        "name": "انمي قاتل الشياطين Kimetsu no Yaiba",
+        "price": 170,
+        "image": "Products/62/1.webp",
+        "category": "backpacks",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/62/2.webp"
+        ],
+        "availableOptions": {
+            "12*22cm": [
+                "بيج"
+            ]
+        }
+    },
+    {
+        "id": 61,
+        "name": "Stitch | ستيتش - Drawstring Bag",
+        "price": 175,
+        "image": "Products/61/1.webp",
+        "category": "backpacks",
+        "isNew": true,
+        "isOffer": false,
+        "altImages": [
+            "Products/61/2.webp"
+        ],
+        "availableOptions": {
+            "32*46cm": [
+                "بيج"
+            ]
+        }
+    }
+]

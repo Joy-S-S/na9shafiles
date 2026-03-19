@@ -1,0 +1,244 @@
+.cartGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.cartItem {
+  display: grid;
+  grid-template-columns: 100px 1fr auto;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  align-items: center;
+}
+
+.cartItemOver {
+  border-color: var(--primary-light);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.itemImage {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  background: #f9f9f9;
+}
+
+.itemInfo h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+
+.itemMeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.itemActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.itemPrice {
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.qtyPicker {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  background: #fdfdfd;
+}
+
+.qtyBtn {
+  width: 32px;
+  height: 32px;
+  min-height: auto;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--primary);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  will-change: transform;
+}
+
+.qtyBtn:hover {
+  background: rgba(var(--primary-rgb), 0.05);
+}
+
+.qtyValue {
+  padding: 0 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  min-width: 32px;
+  text-align: center;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: var(--danger);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  opacity: 0.7;
+  transition: var(--transition);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.removeBtn:hover {
+  opacity: 1;
+  background: rgba(244, 67, 54, 0.05);
+}
+
+/* Summary Sidebar */
+.summaryCard {
+  background: #fff;
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+  /* Border removed for cleaner look */
+  position: sticky;
+  top: 100px;
+}
+
+.summaryTitle {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1.5px solid var(--border);
+  color: var(--primary);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.summaryLabel {
+  color: var(--text-light);
+}
+
+.summaryValue {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.divider {
+  height: 2px;
+  background: var(--border);
+  margin: 20px 0;
+  opacity: 0.5;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.totalLabel {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.totalValue {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--primary);
+}
+
+.checkoutBtn {
+  margin-top: 28px;
+}
+
+/* Empty State */
+.emptyState {
+  padding: 100px 0;
+  text-align: center;
+  background: #fff;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.emptyIcon {
+  font-size: 4rem;
+  color: var(--primary-light);
+  margin-bottom: 24px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .cartGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide { width: 170px; }
+  .track { gap: var(--space-sm); }
+}
+
+@media (max-width: 640px) {
+  .cartItem {
+    grid-template-columns: 80px 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+  .itemActions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+}
